@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Divya Dharshini A | Cyber Security Student &amp; Aspiring Cybersecurity Professional</title>
+  <meta
+    name="description"
+    content="Portfolio of Divya Dharshini A, a B.E. Computer Science and Engineering (Cyber Security) student at NPR College of Engineering and Technology, passionate about ethical cybersecurity, technology, and continuous learning."
+  />
+  <meta
+    name="keywords"
+    content="Divya Dharshini A, Cyber Security Student, Aspiring Cybersecurity Professional, NPR College of Engineering and Technology, Computer Science and Engineering, Ethical Cybersecurity, Portfolio"
+  />
+  <meta name="author" content="Divya Dharshini A" />
+  <meta name="theme-color" content="#030712" />
+
+  <!-- Open Graph / Social Sharing (Update og:url and og:image after deployment) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Divya Dharshini A | Cyber Security Portfolio" />
+  <meta
+    property="og:description"
+    content="B.E. CSE (Cyber Security) student exploring ethical cybersecurity, threat intelligence, and secure technology systems."
+  />
+  <!-- <meta property="og:url" content="https://your-domain.com/" /> -->
+  <!-- <meta property="og:image" content="https://your-domain.com/assets/og-preview.png" /> -->
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Divya Dharshini A | Cyber Security Portfolio" />
+  <meta
+    name="twitter:description"
+    content="B.E. Computer Science and Engineering (Cyber Security) student | Aspiring Cybersecurity Professional."
+  />
+
+  <!-- Canonical URL placeholder: uncomment and update when deployed -->
+  <!-- <link rel="canonical" href="https://your-domain.com/" /> -->
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2300d4ff'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23030712'/%3E%3Cpath d='M32 8L52 16V30C52 43.2 43.4 52.8 32 56C20.6 52.8 12 43.2 12 30V16L32 8Z' fill='%23071024' stroke='url(%23g)' stroke-width='3'/%3E%3Cpath d='M25 22H31C37 22 41 26 41 32C41 38 37 42 31 42H25V22ZM29 26V38H31C34.5 38 37 35.6 37 32C37 28.4 34.5 26 31 26H29Z' fill='%23e5f3ff'/%3E%3C/svg%3E"
+  />
+
+  <!-- Typography (Fast preconnect with graceful system fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Divya Dharshini A",
+      "description": "B.E. Computer Science and Engineering (Cyber Security) student and aspiring cybersecurity professional.",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "NPR College of Engineering and Technology"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <canvas id="cyber-canvas" class="cyber-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Divya Dharshini A — Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="28" height="28" fill="none">
+            <path
+              d="M18 3L31 8.5V17.5C31 25.3 25.4 31.1 18 33C10.6 31.1 5 25.3 5 17.5V8.5L18 3Z"
+              stroke="url(#brandGrad)"
+              stroke-width="1.8"
+              fill="rgba(0, 212, 255, 0.06)"
+            />
+            <text
+              x="18"
+              y="22.5"
+              text-anchor="middle"
+              fill="#e2f1ff"
+              font-family="JetBrains Mono, monospace"
+              font-size="11.5"
+              font-weight="600"
+            >DD</text>
+            <defs>
+              <linearGradient id="brandGrad" x1="5" y1="3" x2="31" y2="33" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#00d4ff" />
+                <stop offset="1" stop-color="#10b981" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Divya Dharshini A</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-sm btn-outline-cyan resume-trigger" aria-label="Download Resume">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Resume</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <nav class="mobile-nav-links" aria-label="Mobile navigation">
+        <a href="#home" class="mobile-nav-link" data-section="home"><span>01</span>Home</a>
+        <a href="#about" class="mobile-nav-link" data-section="about"><span>02</span>About Me</a>
+        <a href="#education" class="mobile-nav-link" data-section="education"><span>03</span>Education</a>
+        <a href="#projects" class="mobile-nav-link" data-section="projects"><span>04</span>Projects</a>
+        <a href="#achievements" class="mobile-nav-link" data-section="achievements"><span>05</span>Achievements</a>
+        <a href="#contact" class="mobile-nav-link" data-section="contact"><span>06</span>Contact</a>
+      </nav>
+      <div class="mobile-nav-footer">
+        <button type="button" class="btn btn-primary btn-full resume-trigger">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Download Resume
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO / HOME SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal" style="--delay: 0ms">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="mono">B.E. CSE (Cyber Security) &bull; Semester III</span>
+          </div>
+
+          <p class="hero-greeting mono reveal" style="--delay: 80ms">&gt; hello_world, i am</p>
+
+          <h1 class="hero-title reveal" style="--delay: 140ms">
+            Divya Dharshini <span class="text-gradient">A</span>
+          </h1>
+
+          <h2 class="hero-headline reveal" style="--delay: 200ms">
+            Cyber Security Student <span class="sep" aria-hidden="true">|</span> Aspiring Cybersecurity Professional
+          </h2>
+
+          <p class="hero-description reveal" style="--delay: 260ms">
+            Undergraduate student at <strong>NPR College of Engineering and Technology</strong> driven by a strong curiosity for technology, ethical cybersecurity, programming, and building safer digital systems through continuous learning.
+          </p>
+
+          <div class="hero-cta-group reveal" style="--delay: 320ms">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+            <button type="button" class="btn btn-ghost resume-trigger">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Resume</span>
+            </button>
+          </div>
+
+          <div class="hero-socials reveal" style="--delay: 380ms" aria-label="Social links">
+            <a href="#contact" class="social-icon-link" data-social="github" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+              </svg>
+            </a>
+            <a href="#contact" class="social-icon-link" data-social="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+            </a>
+            <a href="#contact" class="social-icon-link" data-social="email" aria-label="Send an email" title="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </a>
+            <span class="social-divider" aria-hidden="true"></span>
+            <span class="social-note mono">Editable links in <code>config.js</code></span>
+          </div>
+        </div>
+
+        <!-- Futuristic Cyber Terminal Panel -->
+        <div class="hero-visual reveal" style="--delay: 240ms">
+          <div class="hud-frame">
+            <div class="hud-corner hud-tl" aria-hidden="true"></div>
+            <div class="hud-corner hud-tr" aria-hidden="true"></div>
+            <div class="hud-corner hud-bl" aria-hidden="true"></div>
+            <div class="hud-corner hud-br" aria-hidden="true"></div>
+
+            <div class="terminal-window" role="region" aria-label="Profile system overview">
+              <div class="terminal-header">
+                <div class="terminal-dots" aria-hidden="true">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-amber"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <span class="terminal-title mono">divya@cyber-node:~</span>
+                <span class="terminal-badge mono">ACTIVE</span>
+              </div>
+
+              <div class="terminal-body mono">
+                <div class="term-line">
+                  <span class="prompt">$</span>
+                  <span class="cmd" id="typed-cmd">whoami</span><span class="cursor" aria-hidden="true"></span>
+                </div>
+                <div class="term-output">
+                  <p><span class="key">name</span><span class="colon">:</span> <span class="val">"Divya Dharshini A"</span></p>
+                  <p><span class="key">degree</span><span class="colon">:</span> <span class="val">"B.E. CSE (Cyber Security)"</span></p>
+                  <p><span class="key">college</span><span class="colon">:</span> <span class="val">"NPR College of Eng. &amp; Tech."</span></p>
+                  <p><span class="key">semester</span><span class="colon">:</span> <span class="val-green">"III — In Progress"</span></p>
+                </div>
+
+                <div class="term-divider"></div>
+
+                <div class="term-line">
+                  <span class="prompt">$</span>
+                  <span class="cmd">cat focus_areas.json</span>
+                </div>
+                <div class="term-output">
+                  <p class="val-muted">[</p>
+                  <p class="indent"><span class="val-cyan">"Ethical Cybersecurity"</span>,</p>
+                  <p class="indent"><span class="val-cyan">"Programming"</span>,</p>
+                  <p class="indent"><span class="val-cyan">"Technology &amp; Innovation"</span>,</p>
+                  <p class="indent"><span class="val-green">"Continuous Learning"</span></p>
+                  <p class="val-muted">]</p>
+                </div>
+
+                <div class="term-divider"></div>
+
+                <div class="term-stats">
+                  <div class="term-stat">
+                    <span class="stat-num">03</span>
+                    <span class="stat-label">Featured Projects</span>
+                  </div>
+                  <div class="term-stat">
+                    <span class="stat-num">III</span>
+                    <span class="stat-label">Current Semester</span>
+                  </div>
+                  <div class="term-stat">
+                    <span class="stat-num stat-green">OPEN</span>
+                    <span class="stat-label">To Learning</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me section">
+        <span class="scroll-mouse" aria-hidden="true">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="mono scroll-label">scroll</span>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">// 01. about_me</span>
+          <h2 class="section-title">Driven by Curiosity &amp; <span class="text-gradient">Ethical Security</span></h2>
+          <p class="section-subtitle">
+            Building a strong foundation in computer science and cybersecurity through disciplined study, hands-on projects, and continuous exploration.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio glass-card spotlight-card reveal">
+            <div class="card-tag mono">PROFILE_SUMMARY</div>
+            <p class="about-lead">
+              I am <strong>Divya Dharshini A</strong>, currently pursuing my <strong>B.E. in Computer Science and Engineering (Cyber Security)</strong> at <strong>NPR College of Engineering and Technology</strong> (Semester III).
+            </p>
+            <p>
+              I am passionate about understanding how modern technology works—and more importantly, how to defend it responsibly. My interests span ethical cybersecurity, programming, threat awareness, and problem-solving through practical student projects.
+            </p>
+            <p>
+              As an aspiring cybersecurity professional, I value curiosity, clean engineering principles, and continuous learning. I am actively developing my knowledge and look forward to collaborating on meaningful technical initiatives and learning from real-world challenges.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-dot cyan" aria-hidden="true"></span>
+                <span>Ethical &amp; defensive cybersecurity mindset</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-dot green" aria-hidden="true"></span>
+                <span>Committed to continuous hands-on learning</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="interests-grid">
+            <article class="interest-card glass-card spotlight-card reveal" style="--delay: 60ms">
+              <div class="icon-box cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <h3>Ethical Cybersecurity</h3>
+              <p>Exploring how defensive thinking, threat analysis, and responsible security practices protect users and digital infrastructure.</p>
+            </article>
+
+            <article class="interest-card glass-card spotlight-card reveal" style="--delay: 120ms">
+              <div class="icon-box green">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </div>
+              <h3>Programming</h3>
+              <p>Strengthening algorithmic thinking and software fundamentals to build reliable, security-conscious applications.</p>
+            </article>
+
+            <article class="interest-card glass-card spotlight-card reveal" style="--delay: 180ms">
+              <div class="icon-box cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <rect x="9" y="9" width="6" height="6" />
+                  <line x1="9" y1="1" x2="9" y2="4" />
+                  <line x1="15" y1="1" x2="15" y2="4" />
+                  <line x1="9" y1="20" x2="9" y2="23" />
+                  <line x1="15" y1="20" x2="15" y2="23" />
+                  <line x1="20" y1="9" x2="23" y2="9" />
+                  <line x1="20" y1="14" x2="23" y2="14" />
+                  <line x1="1" y1="9" x2="4" y2="9" />
+                  <line x1="1" y1="14" x2="4" y2="14" />
+                </svg>
+              </div>
+              <h3>Emerging Technology</h3>
+              <p>Following advancements across connected systems, intelligent threat tooling, and modern computing architectures.</p>
+            </article>
+
+            <article class="interest-card glass-card spotlight-card reveal" style="--delay: 240ms">
+              <div class="icon-box green">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+              </div>
+              <h3>Continuous Learning</h3>
+              <p>Growing step by step through coursework, academic projects, technical events, and hands-on curiosity.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Editable Technical Toolkit Strip (No fabricated expertise!) -->
+        <div class="toolkit-panel glass-card reveal" style="--delay: 140ms">
+          <div class="toolkit-header">
+            <span class="mono toolkit-title">&gt; technical_toolkit</span>
+            <span class="placeholder-badge mono">Editable Placeholders</span>
+          </div>
+          <p class="toolkit-note">
+            Customize these slots in <code>config.js</code> with the specific programming languages, tools, and platforms you have worked with.
+          </p>
+          <div class="toolkit-grid" id="toolkit-grid">
+            <div class="toolkit-group">
+              <h3 class="mono">Languages</h3>
+              <div class="chip-list">
+                <span class="chip chip-placeholder">[Add Language 1]</span>
+                <span class="chip chip-placeholder">[Add Language 2]</span>
+                <span class="chip chip-placeholder">[Add Language 3]</span>
+              </div>
+            </div>
+            <div class="toolkit-group">
+              <h3 class="mono">Security &amp; Concepts</h3>
+              <div class="chip-list">
+                <span class="chip chip-placeholder">[Add Security Tool / Concept]</span>
+                <span class="chip chip-placeholder">[Add Platform / OS]</span>
+              </div>
+            </div>
+            <div class="toolkit-group">
+              <h3 class="mono">Tools &amp; Workflow</h3>
+              <div class="chip-list">
+                <span class="chip chip-placeholder">[Add Version Control / IDE]</span>
+                <span class="chip chip-placeholder">[Add Framework / DB]</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">// 02. education</span>
+          <h2 class="section-title">Academic <span class="text-gradient">Foundation</span></h2>
+          <p class="section-subtitle">
+            Formal undergraduate training focused on computer science fundamentals and specialized cybersecurity education.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-core"></span>
+            </div>
+            <div class="timeline-card glass-card spotlight-card">
+              <div class="timeline-top">
+                <span class="status-chip status-active mono">
+                  <span class="mini-dot" aria-hidden="true"></span>
+                  Currently Pursuing &bull; Semester III
+                </span>
+                <span class="timeline-year mono placeholder-text" id="edu-period">[Add Start – Expected End Year]</span>
+              </div>
+
+              <h3 class="timeline-degree">B.E. Computer Science and Engineering (Cyber Security)</h3>
+              <p class="timeline-institution">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+                NPR College of Engineering and Technology
+              </p>
+
+              <p class="timeline-desc">
+                Pursuing an undergraduate engineering degree specializing in Cyber Security, building core strengths in computer science, programming, and ethical security practices.
+              </p>
+
+              <div class="timeline-meta">
+                <div class="meta-box">
+                  <span class="meta-label mono">Current Stage</span>
+                  <span class="meta-value">Semester III</span>
+                </div>
+                <div class="meta-box">
+                  <span class="meta-label mono">Specialization</span>
+                  <span class="meta-value">Cyber Security</span>
+                </div>
+                <div class="meta-box">
+                  <span class="meta-label mono">CGPA / Standing</span>
+                  <span class="meta-value placeholder-text" id="edu-score">[Optional — Add CGPA]</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item timeline-item-optional reveal" style="--delay: 120ms">
+            <div class="timeline-marker marker-muted" aria-hidden="true">
+              <span class="marker-core"></span>
+            </div>
+            <div class="timeline-card glass-card card-dashed">
+              <div class="timeline-top">
+                <span class="placeholder-badge mono">Optional Editable Entry</span>
+                <span class="timeline-year mono placeholder-text">[Year]</span>
+              </div>
+              <h3 class="timeline-degree muted-title">[Add Higher Secondary / Previous Education]</h3>
+              <p class="timeline-desc muted-text">
+                Use <code>config.js</code> or edit <code>index.html</code> to include your school name, board, stream, and completion year—or remove this block if you prefer to highlight only your degree.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">// 03. featured_projects</span>
+          <h2 class="section-title">Selected <span class="text-gradient">Projects</span></h2>
+          <p class="section-subtitle">
+            Academic and conceptual engineering initiatives spanning emergency response systems, threat intelligence, and cyber analytics. Select any card for objectives and editable technical details.
+          </p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card spotlight-card reveal" data-project-id="saas-alert">
+            <div class="project-card-top">
+              <div class="project-index mono">PRJ // 01</div>
+              <span class="project-category mono">Safety &amp; Response</span>
+            </div>
+
+            <div class="project-icon-row">
+              <div class="icon-box cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2 2 7l10 5 10-5-10-5Z" />
+                  <path d="m2 17 10 5 10-5" />
+                  <path d="m2 12 10 5 10-5" />
+                </svg>
+              </div>
+              <span class="status-tag mono">[Add Status]</span>
+            </div>
+
+            <h3 class="project-title">Smart Accident Alert &amp; Emergency Response System (SAAS)</h3>
+            <p class="project-desc">
+              A safety-focused system concept designed to detect potential accident events promptly and coordinate timely emergency alerts to help reduce response delays.
+            </p>
+
+            <div class="project-objective">
+              <span class="objective-label mono">Objective</span>
+              <p>Enable rapid incident detection and streamlined emergency notification workflow.</p>
+            </div>
+
+            <div class="chip-list">
+              <span class="chip chip-placeholder">[Add Sensors / Hardware]</span>
+              <span class="chip chip-placeholder">[Add Backend / API]</span>
+              <span class="chip chip-placeholder">[Add Alert Channel]</span>
+            </div>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-outline-cyan open-project-modal" data-project-id="saas-alert">
+                View Details
+              </button>
+              <a href="#contact" class="project-link-icon mono github-link" data-project-id="saas-alert" title="GitHub Repository (Editable Placeholder)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>[Add Repo]</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card spotlight-card reveal" style="--delay: 90ms" data-project-id="ai-threat-intel">
+            <div class="project-card-top">
+              <div class="project-index mono">PRJ // 02</div>
+              <span class="project-category mono">Threat Intelligence</span>
+            </div>
+
+            <div class="project-icon-row">
+              <div class="icon-box green">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <circle cx="12" cy="11" r="2.5" />
+                  <path d="M12 13.5V16" />
+                </svg>
+              </div>
+              <span class="status-tag mono">[Add Status]</span>
+            </div>
+
+            <h3 class="project-title">AI-Based Threat Intelligence Platform</h3>
+            <p class="project-desc">
+              A cybersecurity platform concept aimed at leveraging AI-assisted analysis to aggregate threat indicators, surface actionable insights, and support proactive defense.
+            </p>
+
+            <div class="project-objective">
+              <span class="objective-label mono">Objective</span>
+              <p>Assist analysts in identifying patterns and prioritizing potential cyber threats efficiently.</p>
+            </div>
+
+            <div class="chip-list">
+              <span class="chip chip-placeholder">[Add ML / AI Stack]</span>
+              <span class="chip chip-placeholder">[Add Threat Feeds]</span>
+              <span class="chip chip-placeholder">[Add Dashboard Tech]</span>
+            </div>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-outline-cyan open-project-modal" data-project-id="ai-threat-intel">
+                View Details
+              </button>
+              <a href="#contact" class="project-link-icon mono github-link" data-project-id="ai-threat-intel" title="GitHub Repository (Editable Placeholder)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>[Add Repo]</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card spotlight-card reveal" style="--delay: 180ms" data-project-id="cyber-analytics">
+            <div class="project-card-top">
+              <div class="project-index mono">PRJ // 03</div>
+              <span class="project-category mono">Security Analytics</span>
+            </div>
+
+            <div class="project-icon-row">
+              <div class="icon-box cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="20" x2="18" y2="10" />
+                  <line x1="12" y1="20" x2="12" y2="4" />
+                  <line x1="6" y1="20" x2="6" y2="14" />
+                </svg>
+              </div>
+              <span class="status-tag mono">[Add Status]</span>
+            </div>
+
+            <h3 class="project-title">Cyber Threat Analytics System</h3>
+            <p class="project-desc">
+              An analytical framework concept focused on organizing security event data, visualizing risk trends, and improving visibility into evolving cyber threat patterns.
+            </p>
+
+            <div class="project-objective">
+              <span class="objective-label mono">Objective</span>
+              <p>Transform raw security logs and telemetry into clear, decision-ready visual analytics.</p>
+            </div>
+
+            <div class="chip-list">
+              <span class="chip chip-placeholder">[Add Data Processing]</span>
+              <span class="chip chip-placeholder">[Add Visualization Tool]</span>
+              <span class="chip chip-placeholder">[Add Database]</span>
+            </div>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-outline-cyan open-project-modal" data-project-id="cyber-analytics">
+                View Details
+              </button>
+              <a href="#contact" class="project-link-icon mono github-link" data-project-id="cyber-analytics" title="GitHub Repository (Editable Placeholder)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>[Add Repo]</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-footnote mono reveal">
+          // Note: Project descriptions outline conceptual scope. Replace technology tags, status, and GitHub links inside <code>config.js</code> with your verified implementation details.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. ACHIEVEMENTS SECTION -->
+    <section id="achievements" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">// 04. achievements</span>
+          <h2 class="section-title">Milestones &amp; <span class="text-gradient">Activities</span></h2>
+          <p class="section-subtitle">
+            Structured space for hackathon participation, technical activities, and academic achievements. Update the placeholder entries with your verified records before publishing.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card glass-card spotlight-card reveal">
+            <div class="achievement-head">
+              <div class="icon-box cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                  <path d="M4 22h16" />
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+                </svg>
+              </div>
+              <span class="placeholder-badge mono">Editable</span>
+            </div>
+            <h3>Hackathon Participation</h3>
+            <ul class="achievement-list" id="ach-hackathons">
+              <li>
+                <span class="ach-title">[Hackathon Name — Year]</span>
+                <span class="ach-meta">[Organizer / Problem Domain / Role or Outcome]</span>
+              </li>
+              <li>
+                <span class="ach-title">[Add Another Hackathon — Optional]</span>
+                <span class="ach-meta">[Team contribution or key takeaway]</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="achievement-card glass-card spotlight-card reveal" style="--delay: 90ms">
+            <div class="achievement-head">
+              <div class="icon-box green">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="4 17 10 11 4 5" />
+                  <line x1="12" y1="19" x2="20" y2="19" />
+                </svg>
+              </div>
+              <span class="placeholder-badge mono">Editable</span>
+            </div>
+            <h3>Technical Activities</h3>
+            <ul class="achievement-list" id="ach-technical">
+              <li>
+                <span class="ach-title">[Workshop / Seminar / CTF Name]</span>
+                <span class="ach-meta">[Institution or Club &bull; Date]</span>
+              </li>
+              <li>
+                <span class="ach-title">[Club Membership / Technical Event]</span>
+                <span class="ach-meta">[Describe participation or learning highlight]</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="achievement-card glass-card spotlight-card reveal" style="--delay: 180ms">
+            <div class="achievement-head">
+              <div class="icon-box cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+              </div>
+              <span class="placeholder-badge mono">Editable</span>
+            </div>
+            <h3>Academic Achievements</h3>
+            <ul class="achievement-list" id="ach-academic">
+              <li>
+                <span class="ach-title">[Academic Milestone / Recognition]</span>
+                <span class="ach-meta">[Semester / Awarding Body &bull; Year]</span>
+              </li>
+              <li>
+                <span class="ach-title">[Verified Course / Certification — Optional]</span>
+                <span class="ach-meta">[Add only completed &amp; verified credentials]</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">// 05. contact</span>
+          <h2 class="section-title">Get In <span class="text-gradient">Touch</span></h2>
+          <p class="section-subtitle">
+            Interested in connecting regarding cybersecurity learning, collaborative student projects, or academic opportunities? Reach out through any channel below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info reveal">
+            <div class="glass-card spotlight-card contact-card">
+              <h3 class="contact-card-title">Direct Channels</h3>
+              <p class="contact-card-note">
+                Replace these placeholder values inside <code>config.js</code> with your real contact details before sharing this portfolio.
+              </p>
+
+              <div class="contact-list">
+                <div class="contact-item">
+                  <div class="icon-box cyan icon-box-sm">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label mono">Email</span>
+                    <a href="mailto:your.email@example.com" class="contact-value" id="contact-email-link">your.email@example.com</a>
+                  </div>
+                  <button type="button" class="icon-action-btn" id="copy-email-btn" aria-label="Copy email address" title="Copy email">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="contact-item">
+                  <div class="icon-box green icon-box-sm">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label mono">LinkedIn</span>
+                    <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" class="contact-value" id="contact-linkedin-link">linkedin.com/in/your-profile</a>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="icon-box cyan icon-box-sm">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label mono">GitHub</span>
+                    <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="contact-value" id="contact-github-link">github.com/your-username</a>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="icon-box green icon-box-sm">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label mono">Institution</span>
+                    <span class="contact-value static-val">NPR College of Engineering and Technology</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="resume-banner">
+                <div>
+                  <span class="mono banner-kicker">RESUME_FILE</span>
+                  <p class="banner-text">Attach your PDF resume in <code>config.js</code> to enable instant one-click downloads.</p>
+                </div>
+                <button type="button" class="btn btn-sm btn-outline-green resume-trigger">
+                  Download Resume
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-form-wrap reveal" style="--delay: 100ms">
+            <form id="contact-form" class="glass-card contact-form" novalidate>
+              <div class="form-header">
+                <span class="mono form-kicker">&gt; send_message</span>
+                <span class="placeholder-badge mono" id="form-mode-badge">Preview Mode</span>
+              </div>
+
+              <!-- Honeypot field for basic spam prevention -->
+              <div class="visually-hidden" aria-hidden="true">
+                <label for="website">Website</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name</label>
+                  <input type="text" id="name" name="name" placeholder="Enter your name" required autocomplete="name" />
+                  <span class="field-error" id="error-name" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+                  <span class="field-error" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Collaboration, project inquiry, or hello" required />
+                <span class="field-error" id="error-subject" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                <span class="field-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                <span>Transmit Message</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-logo">
+          <span class="brand-text">Divya Dharshini A</span>
+        </a>
+        <p class="footer-tagline">Cyber Security Student &bull; Aspiring Cybersecurity Professional</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials" aria-label="Footer social links">
+        <a href="#contact" class="social-icon-link social-sm" data-social="github" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+          </svg>
+        </a>
+        <a href="#contact" class="social-icon-link social-sm" data-social="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+          </svg>
+        </a>
+        <a href="#contact" class="social-icon-link social-sm" data-social="email" aria-label="Email">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="mono">&copy; <span id="current-year">2026</span> Divya Dharshini A. All rights reserved.</p>
+      <p class="mono footer-note">NPR College of Engineering and Technology &bull; Cyber Security</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" aria-hidden="true">
+    <div class="modal-panel glass-card">
+      <button type="button" class="modal-close" id="close-project-modal" aria-label="Close project details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <div class="modal-kicker-row">
+        <span class="mono modal-kicker" id="modal-project-code">PRJ // 01</span>
+        <span class="status-tag mono" id="modal-project-status">[Add Status]</span>
+      </div>
+
+      <h3 class="modal-title" id="modal-project-title">Project Title</h3>
+      <p class="modal-description" id="modal-project-desc"></p>
+
+      <div class="modal-section">
+        <h4 class="mono">Key Objectives</h4>
+        <ul class="modal-list" id="modal-project-objectives"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4 class="mono">Technologies Used</h4>
+        <div class="chip-list" id="modal-project-tech"></div>
+      </div>
+
+      <div class="modal-section">
+        <h4 class="mono">Implementation Notes</h4>
+        <p class="modal-note" id="modal-project-note"></p>
+      </div>
+
+      <div class="modal-actions">
+        <a href="#contact" class="btn btn-primary" id="modal-github-btn" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+          </svg>
+          <span id="modal-github-label">Repository Link Pending</span>
+        </a>
+        <button type="button" class="btn btn-secondary" id="modal-done-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Placeholder Notice Modal -->
+  <div class="modal-overlay" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" aria-hidden="true">
+    <div class="modal-panel modal-panel-sm glass-card">
+      <button type="button" class="modal-close" id="close-resume-modal" aria-label="Close resume notice">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <div class="icon-box cyan modal-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+          <polyline points="14 2 14 8 20 8" />
+          <line x1="12" y1="18" x2="12" y2="12" />
+          <line x1="9" y1="15" x2="15" y2="15" />
+        </svg>
+      </div>
+
+      <h3 class="modal-title" id="resume-modal-title">Resume PDF Placeholder</h3>
+      <p class="modal-description">
+        No resume file is linked yet so you won't hit a broken download. To activate one-click downloading:
+      </p>
+      <ol class="modal-steps">
+        <li>Create an <code>assets/</code> folder next to <code>index.html</code> and place your PDF inside (for example, <code>assets/Divya_Dharshini_A_Resume.pdf</code>).</li>
+        <li>Open <code>config.js</code> and set <code>resumeUrl</code> to that path.</li>
+      </ol>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary btn-full" id="resume-modal-ok">Got It</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
